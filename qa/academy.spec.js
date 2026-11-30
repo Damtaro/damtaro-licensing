@@ -14,8 +14,8 @@ test('Academy is directly addressable, localized and has independent metadata', 
   await expect(page).toHaveURL(/\/academy\/?$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'es');
   await expect(page).toHaveTitle('DAMTARO ACADEMY | Producción Musical con FL Studio');
-  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://damtaro.com/academy');
-  await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', 'https://damtaro.com/academy');
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://damtaro.com/academy/');
+  await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', 'https://damtaro.com/academy/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await expect(page.locator('main > section')).toHaveCount(4);
   await expect(page.getByText('FL Studio', { exact: false }).first()).toBeVisible();
